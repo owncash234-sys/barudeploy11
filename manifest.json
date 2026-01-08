@@ -1,0 +1,19 @@
+
+{
+  "name": "One Anti-Chaos",
+  "short_name": "Anti-Chaos",
+  "description": "Weekly mastery and discipline checklist powered by AI.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3239/3239147.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

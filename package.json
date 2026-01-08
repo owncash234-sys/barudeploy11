@@ -1,0 +1,11 @@
+
+{
+  "name": "one-anti-chaos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Weekly checklist PWA for Android",
+  "scripts": {
+    "start": "serve",
+    "build": "echo 'No build step required'"
+  }
+}
